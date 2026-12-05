@@ -10,8 +10,7 @@
 <img src="assets/whoami.svg" alt="About Marlon R. Pinpin" width="100%">
 
 <img src="assets/s02.svg" alt="02 — Games" width="100%">
-<img src="assets/projects.svg" alt="Projects: BRGY-AI, Seminar Attendance &amp; Feedback System, Dear Stranger, OBStellar" width="100%">
-
+<img src="assets/projects.svg" alt="Projects: BRGY-AI, Flibbi, Editio, Seminar Attendance &amp; Feedback System, Dear Stranger, OBStellar" width="100%">
 
 <img src="assets/s03.svg" alt="03 — Status" width="100%">
 <img src="https://raw.githubusercontent.com/CheonMarlon/CheonMarlon/output/stats.svg" alt="Live GitHub stats generated daily from the GitHub API" width="100%">
